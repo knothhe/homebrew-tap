@@ -1,6 +1,6 @@
 cask "passpine" do
-  version "0.1.20"
-  sha256 "86f53cef562f44afa37768456f23f7973899dfdc45e8c99d546476b6e7547436"
+  version "0.1.21"
+  sha256 "7c11323eede80b7c616791c2240c316667f173e7e124080f49498fc28f058184"
 
   url "https://github.com/knothhe/passpine/releases/download/v#{version}/Passpine-#{version}-macos-arm64.zip"
   name "Passpine"
