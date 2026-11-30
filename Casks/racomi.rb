@@ -1,6 +1,6 @@
 cask "racomi" do
-  version "0.1.9"
-  sha256 "ecece9c9e9d4dabdba6a20ab9beb4acac919d134f990f6be13f7bbce12490db5"
+  version "0.1.11"
+  sha256 "db4cfda880699597be041a1adabb6f726ef5598fa2a456e7839b3e8e648fcd73"
 
   url "https://github.com/knothhe/racomi/releases/download/v#{version}/racomi-#{version}-aarch64-macos.zip"
   name "racomi"
